@@ -16,16 +16,7 @@ Neste repositório, estão disponíveis os notebooks (.ipynb) projetados para ex
 
 ## 📂 Organização do Repositório
 
-* `/notebooks`: Arquivos do Google Colab com o código-fonte detalhado.
-* `/dados`: Link para a base histórica utilizada (ou instruções para download).
-* `README.md`: Documentação principal do projeto.
+* `/Lotofacil`: Arquivos do Google Colab com o código-fonte detalhado.
+* `/dados`: Planilha facil_asloterias_ate_concurso_3580_crescente.xlsx.
+* `README.md`: Arquivo Readme.md.
 
-## 💻 Como utilizar
-
-1. Acesse o notebook de interesse na pasta `/notebooks`.
-2. Clique no botão **"Open in Colab"** (se disponível) ou faça o upload do arquivo para o seu [Google Colab](https://colab.research.google.com/).
-3. Certifique-se de montar o seu Google Drive para que o código possa acessar a base de dados em Excel conforme as instruções nos notebooks.
-
-```python
-from google.colab import drive
-drive.mount('/content/drive')
